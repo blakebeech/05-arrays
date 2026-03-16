@@ -3,15 +3,16 @@ document.getElementById("genre").addEventListener("change", function() {
   // Get the selected genre
   const selectedGenre = document.getElementById("genre").value;
 
-  // Add movies to the movieList based on the selected genre
+  // Add movies to the movieList directly for each genre (no separate arrays)
+  const movieList = [];
   if (selectedGenre === "Comedy") {
-    console.log("You selected 'Comedy'");
+    movieList.push("Groundhog Day", "The Grand Budapest Hotel", "Superbad", "The Nice Guys");
   } else if (selectedGenre === "Action") {
-    console.log("You selected 'Action'");
+    movieList.push("Mad Max: Fury Road", "John Wick", "Die Hard", "The Dark Knight");
   } else if (selectedGenre === "Drama") {
-    console.log("You selected 'Drama'");
+    movieList.push("The Shawshank Redemption", "Forrest Gump", "Moonlight", "Parasite");
   } else if (selectedGenre === "Sci-Fi") {
-    console.log("You selected 'Sci-Fi'");
+    movieList.push("Blade Runner 2049", "Inception", "The Matrix", "Interstellar");
   }
 
   // Display the list of movies on the page
